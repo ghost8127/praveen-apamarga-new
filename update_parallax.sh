@@ -1,0 +1,7 @@
+sed -i 's/const textY = useTransform(scrollY, \[0, 500\], \[0, -100\]);/const textY = useTransform(scrollY, [0, 1000], [0, -350]);/g' src/components/HeroSection.tsx
+sed -i 's/const subTextY = useTransform(scrollY, \[0, 500\], \[0, -150\]);/const subTextY = useTransform(scrollY, [0, 1000], [0, -500]);/g' src/components/HeroSection.tsx
+sed -i 's/const titleLetterSpacing = useTransform(scrollY, \[0, 400\], \["0em", "0.15em"\]);/const titleLetterSpacing = useTransform(scrollY, [0, 1000], ["0em", "0.3em"]);/g' src/components/HeroSection.tsx
+sed -i 's/const titleOpacity = useTransform(scrollY, \[0, 400\], \[1, 0.7\]);/const titleOpacity = useTransform(scrollY, [0, 800], [1, 0.2]);/g' src/components/HeroSection.tsx
+sed -i 's/const plantY = useTransform(scrollY, \[0, 500\], \[0, -30\]);/const plantY = useTransform(scrollY, [0, 1000], [0, -200]);/g' src/components/HeroSection.tsx
+sed -i 's/const plantScale = useTransform(scrollY, \[0, 500\], \[1, 1.05\]);/const plantScale = useTransform(scrollY, [0, 1000], [1, 1.25]);/g' src/components/HeroSection.tsx
+sed -i 's/const annotationsOpacity = useTransform(scrollY, \[0, 150\], \[1, 0\]);/const annotationsOpacity = useTransform(scrollY, [0, 300], [1, 0]);\n  const glow1Y = useTransform(scrollY, [0, 1000], [0, 350]);\n  const glow2Y = useTransform(scrollY, [0, 1000], [0, -450]);\n  const gridY = useTransform(scrollY, [0, 1000], [0, 150]);/g' src/components/HeroSection.tsx

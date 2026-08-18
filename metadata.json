@@ -1,0 +1,6 @@
+{
+  "name": "Apamarga Research",
+  "description": "An interactive botanical and scientific exploration of Apamarga (Achyranthes aspera L.)",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

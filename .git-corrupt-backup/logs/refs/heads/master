@@ -1,0 +1,11 @@
+0000000000000000000000000000000000000000 9fea1b10e1514cdb3c35119f4eb0cd8d0bbbd147 AI Bot <bot@example.com> 1786815465 +0000	commit (initial): Initialize after index corruption
+9fea1b10e1514cdb3c35119f4eb0cd8d0bbbd147 43b5220bb6c099f18a6640f8c171ff5cfcc10422 AI Bot <bot@example.com> 1786815626 +0000	commit: Apply warm archival-paper background to Ayurvedic Lens and Evidence & Limits sections
+43b5220bb6c099f18a6640f8c171ff5cfcc10422 a58014c2cfa315299b719c7a08acd8241df373a2 AI Bot <bot@example.com> 1786815809 +0000	commit: Adjust typography: Use Playfair Display for headings and darker font weights for body text in warm background sections
+a58014c2cfa315299b719c7a08acd8241df373a2 0917a3d13ef945a555c41ddc4bcb95bcedbefe18 AI Bot <bot@example.com> 1786816083 +0000	commit: Add intersection observer scroll animations for premium editorial feel
+0917a3d13ef945a555c41ddc4bcb95bcedbefe18 d5a43564c4609238c33174ebab9298133b152650 AI Bot <bot@example.com> 1786816636 +0000	commit: Apply IntersectionObserver scroll reveal to main section containers
+d5a43564c4609238c33174ebab9298133b152650 703b6c5ee36eb781a0a64cb621d1ff58fbaf96cc AI Bot <bot@example.com> 1786817289 +0000	commit: Simplify Research section: replace detailed modal with minimalist PDF gateway
+703b6c5ee36eb781a0a64cb621d1ff58fbaf96cc e2dba11f849d31626a02268eef753cdd26900ca3 AI Bot <bot@example.com> 1786821374 +0000	commit: Add 3-document research section with future-proof logic
+e2dba11f849d31626a02268eef753cdd26900ca3 4aa327bae4b51c869911e3f794641cf22e7016b2 AI Bot <bot@example.com> 1786821835 +0000	commit: Fix ugly white scrollbar in dark theme using color-scheme and custom WebKit scrollbar styles
+4aa327bae4b51c869911e3f794641cf22e7016b2 25b5701de0114927e45c54e47171d5e6568a37dd AI Bot <bot@example.com> 1786822046 +0000	commit: Completely hide all scrollbars globally for a seamless immersive view without double scrollbars
+25b5701de0114927e45c54e47171d5e6568a37dd 1abbd10b1bfb944f72cb13c14e8ddee8987a7f81 AI Bot <bot@example.com> 1786822133 +0000	commit: Optimize scroll reveal with requestAnimationFrame and explicit CSS transitions
+1abbd10b1bfb944f72cb13c14e8ddee8987a7f81 ab633062e91ffad4bd798253b31af8d74de94998 AI Bot <bot@example.com> 1786822511 +0000	commit: Enhance visual appeal with noise texture, elegant grid styling, and atmospheric glows

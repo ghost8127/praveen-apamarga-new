@@ -1,0 +1,1 @@
+sed -i '/<FadeIn as="section" id="morphology"/a \      {/* Ambient SVG Glow */}\n      <div className="absolute inset-0 w-full h-full overflow-hidden pointer-events-none">\n        <div className="absolute top-[40%] right-[10%] w-[40%] h-[40%] rounded-full bg-[#1b3b28] opacity-20 blur-[150px]"></div>\n      </div>' src/components/LookCloserSection.tsx

@@ -1,0 +1,1 @@
+sed -i '/<FadeIn as="section"/a \      {/* Ambient Ending Glow */}\n      <div className="absolute inset-0 w-full h-full overflow-hidden pointer-events-none">\n        <div className="absolute top-[20%] left-[20%] w-[60%] h-[60%] rounded-full bg-[#1b3b28] opacity-10 blur-[150px]"></div>\n      </div>' src/components/EndingSection.tsx

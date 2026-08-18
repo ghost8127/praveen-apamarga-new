@@ -1,0 +1,1 @@
+sed -i '/<FadeIn as="section" id="phytochemistry"/a \      {/* Ambient Phytochem Glow */}\n      <div className="absolute inset-0 w-full h-full overflow-hidden pointer-events-none">\n        <div className="absolute top-[10%] left-[5%] w-[30%] h-[30%] rounded-full bg-[#3b6e58] opacity-10 blur-[150px]"></div>\n      </div>' src/components/InsideThePlantSection.tsx
