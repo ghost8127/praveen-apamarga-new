@@ -113,8 +113,8 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ onScrollNext }) => {
       <div className="absolute top-0 left-0 w-full h-full overflow-hidden pointer-events-none">
         <div className="absolute -top-[20%] -left-[10%] w-[50%] h-[50%] rounded-full bg-[#1b3b28] opacity-20 hidden md:block blur-3xl"></div>
         <div className="absolute top-[30%] -right-[20%] w-[60%] h-[60%] rounded-full bg-[#0a1f14] opacity-40 hidden md:block blur-3xl"></div>
+        <div className="absolute -top-[50%] -left-[50%] w-[200%] h-[200%] opacity-[0.02] bg-[linear-gradient(to_right,#ffffff_1px,transparent_1px),linear-gradient(to_bottom,#ffffff_1px,transparent_1px)] bg-[size:4rem_4rem] pointer-events-none" />
       </div>
-      <div className="absolute -top-[50%] -left-[50%] w-[200%] h-[200%] opacity-[0.02] bg-[linear-gradient(to_right,#ffffff_1px,transparent_1px),linear-gradient(to_bottom,#ffffff_1px,transparent_1px)] bg-[size:4rem_4rem] pointer-events-none" />
 
       {/* Main Composition Layout */}
       <div className="relative z-10 max-w-6xl mx-auto w-full flex-1 flex flex-col items-center justify-center text-center gap-4 sm:gap-6 mt-2 sm:mt-4">
