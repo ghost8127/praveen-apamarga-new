@@ -105,7 +105,7 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ onScrollNext }) => {
   return (
     <section 
       id="hero" 
-      className="relative min-h-[100svh] w-full bg-transparent text-white flex flex-col justify-between pt-20 sm:pt-24 pb-8 px-4 sm:px-8 overflow-x-hidden select-none"
+      className="relative min-h-[100svh] w-full bg-transparent text-white flex flex-col justify-between pt-20 sm:pt-24 pb-8 px-4 sm:px-8 select-none"
     >
       {/* Background Subtle Gradient & Grid */}
       <div className="absolute inset-0 bg-[radial-gradient(circle_at_50%_50%,rgba(45,74,59,0.18)_0%,transparent_70%)] pointer-events-none" />

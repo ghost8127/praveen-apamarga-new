@@ -1,4 +1,5 @@
 import React, { useState, useEffect } from 'react';
+import { motion, useScroll, useSpring } from 'motion/react';
 
 interface HeaderNavProps {
   onJumpToSection: (id: string) => void;
@@ -7,14 +8,19 @@ interface HeaderNavProps {
 export const HeaderNav: React.FC<HeaderNavProps> = ({
   onJumpToSection,
 }) => {
-  const [scrollProgress, setScrollProgress] = useState(0);
+  
+  const { scrollYProgress } = useScroll();
+  const scaleX = useSpring(scrollYProgress, {
+    stiffness: 100,
+    damping: 30,
+    restDelta: 0.001
+  });
+
   const [activeSection, setActiveSection] = useState('01 / OPENING');
 
   useEffect(() => {
     const handleScroll = () => {
-      const totalHeight = document.documentElement.scrollHeight - window.innerHeight;
-      const progress = totalHeight > 0 ? (window.scrollY / totalHeight) * 100 : 0;
-      setScrollProgress(progress);
+      
 
       // Section detection
       const sections = [
@@ -54,9 +60,9 @@ export const HeaderNav: React.FC<HeaderNavProps> = ({
   return (
     <header className="fixed top-0 left-0 right-0 z-40 transition-all duration-300 bg-[#080b09]/90 backdrop-blur-md border-b border-[#18261e]/70">
       {/* Progress Bar Top Line */}
-      <div 
-        className="absolute top-0 left-0 h-[2px] bg-[#d4a359] transition-all duration-150 z-50 origin-left"
-        style={{ width: `${scrollProgress}%` }}
+      <motion.div 
+        className="absolute top-0 left-0 right-0 h-[2px] bg-[#d4a359] z-50 origin-left"
+        style={{ scaleX }}
       />
 
       <div className="max-w-7xl mx-auto px-4 md:px-8 h-16 flex items-center justify-between text-xs font-mono tracking-wider text-[#9ab3a3]">

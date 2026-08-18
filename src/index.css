@@ -9,8 +9,8 @@
 
 /* Hide scrollbar globally for IE, Edge and Firefox */
 html, body {
-  overflow-x: hidden;
-  overflow-y: auto;
+  
+  
   -ms-overflow-style: none;  /* IE and Edge */
   scrollbar-width: none;  /* Firefox */
 }
@@ -25,8 +25,8 @@ html {
 
 /* Base font adjustments for high density mobile screens */
 body {
-  overflow-x: hidden;
-  overflow-y: auto;
+  
+  
   font-family: 'Plus Jakarta Sans', sans-serif;
   text-rendering: optimizeLegibility;
   -webkit-font-smoothing: antialiased;
@@ -68,4 +68,7 @@ body {
 }
 .custom-scrollbar::-webkit-scrollbar-thumb:hover {
   background: #2a4535;
+}
+body {
+  overflow-x: clip;
 }

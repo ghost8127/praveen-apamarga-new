@@ -19,7 +19,7 @@ export default function App() {
   };
 
   return (
-    <div className="min-h-screen bg-transparent text-white font-sans antialiased selection:bg-[#3b6e58] selection:text-white ">
+    <div className="min-h-screen bg-transparent text-white font-sans antialiased selection:bg-[#3b6e58] selection:text-white  w-full relative">
       {/* Floating Minimal Navigation */}
       <HeaderNav 
         onJumpToSection={handleJumpToSection}
